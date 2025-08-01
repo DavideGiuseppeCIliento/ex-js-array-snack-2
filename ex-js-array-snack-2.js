@@ -93,7 +93,7 @@ authors.sort((a, b) => {
   return areAuthorsAdults ? a.age - b.age : b.age - a.age;
 });
 
-// # Snack 3 - Calcola l’età media
+// # Snack 4 - Calcola l’età media
 
 // ## Creare un array (ages) che contiene le età degli autori dei libri.
 const ages = books.map((b) => b.author.age);
