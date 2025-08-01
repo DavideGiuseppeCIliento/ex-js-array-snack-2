@@ -96,5 +96,12 @@ authors.sort((a, b) => {
 // # Snack 3 - Calcola l’età media
 
 // ## Creare un array (ages) che contiene le età degli autori dei libri.
+const ages = books.map((b) => b.author.age);
+
 // ## Calcola la somma delle età (agesSum) usando reduce.
+const agesSum = ages.reduce((acc, age) => {
+  return acc + age;
+});
+
 // ## Stampa in console l’età media degli autori dei libri.
+console.log(agesSum / ages.length);
